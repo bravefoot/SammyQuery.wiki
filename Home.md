@@ -5,7 +5,7 @@
 |VERB|URL|RESPONSE|
 |----|---|--------|
 |POST | /register | {url: String} | |
-|POST | /query | {QUERY} | |
+|GET | /query | {QUERY} | |
 |POST | /response | {code: Number, response: [String]} | |
 
 ##Module
