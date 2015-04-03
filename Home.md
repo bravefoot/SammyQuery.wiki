@@ -2,7 +2,7 @@
 
 ##Coordinator
 
-|VERB|URL|RESPONSE|
+|VERB|URL|BODY|RESPONSE|
 |----|---|--------|
 |POST | /register | {url: String} | |
 |GET | /query | {QUERY} | |
@@ -10,10 +10,10 @@
 
 ##Module
 
-|VERB|URL|RESPONSE|
+|VERB|URL|BODY|RESPONSE|
 |----|---|--------|
 |POST | /query | {QUERY} | RESPONSE 202 or 400 |
 
 ##QUERY
 
-{type: String, subtype: String, data:[QUERY] or QUERY}
+{id: Number, type: String, subtype: String, data:[QUERY] or QUERY}
