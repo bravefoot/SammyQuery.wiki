@@ -1,11 +1,12 @@
 #API
 
 ##Coordinator
+
 |VERB|URL|RESPONSE|
-|----|---|
-|POST | /register | {url: String} ||
-|POST | /query | {QUERY} ||
-|POST | /response | {code: Number, response: [String]} ||
+|----|---|--------|
+|POST | /register | {url: String} | |
+|POST | /query | {QUERY} | |
+|POST | /response | {code: Number, response: [String]} | |
 
 ##Module
 
