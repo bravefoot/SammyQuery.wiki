@@ -12,4 +12,4 @@
 
 |VERB|URL|BODY|RESPONSE|
 |----|---|----|--------|
-|POST | /query | {id: Number, type: String, data:[QUERY]} | RESPONSE 202, or 400 |
+|POST | /query | {id: Number, type: String, data:[QUERY]} | RESPONSE 202 or 400 |
