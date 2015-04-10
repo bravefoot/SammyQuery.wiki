@@ -22,7 +22,10 @@
   "type":"commerce",
   "data":[{
     "type":"song",
-    "data":["Viva la Vida"]
+    "data":[{
+      "type":"title",
+      "data":["Viva la Vida"]
+    }]
   }]
 }
 ```
