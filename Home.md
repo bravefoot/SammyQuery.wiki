@@ -15,8 +15,23 @@
 |POST | /query | {id: Number, type: String, data:[QUERY]} | RESPONSE 202 or 400 |
 
 ##Examples
+1 Simple query to find the price of "Viva la Vida"
 ```json
 {
+  id:0,
+  type:'commerce',
+  data:[{
+    type:'song',
+    data:['Viva la Vida']
+  }]
+}
+```
 
+2 Simple qury to find the top rated songs
+```json
+{
+  id:0,
+  type:'song',
+  data:['top 5']
 }
 ```
