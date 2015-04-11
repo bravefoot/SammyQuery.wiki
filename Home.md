@@ -45,38 +45,7 @@
   }]
 }
 ```
-
-##2 Find the price of "Bomb's Away" album
-###Query
-```json
-{
-  "id":1,
-  "query":"commerce",
-  "data":[{
-    "query":"album",
-    "data":[{
-       "artist_name":"Sheppard",
-       "album_name":"Bomb's Away"
-     }]
-  }]
-}
-```
-###Response
-```json
-{
-  "id":1,
-  "query":"commerce",
-  "data":[{
-    "query":"album",
-    "data":[{
-       "artist_name":"Sheppard",
-       "album_name":"Bomb's Away",
-       "album_price":"$12.99"
-     }]
-  }]
-}
-```
-##3 Find the top rated songs
+##2 Find the top rated songs
 ###Query
 ```json
 {
@@ -102,5 +71,40 @@
        "track_name":"Uptown Funk You Up"
       }
    ]
+}
+```
+##3 Find the top rated songs
+###Query
+```json
+{
+  "id":2,
+  "query":"commerce",
+  "data":[{
+     "id":2,
+     "query":"Top Songs",
+     "data":[{}]
+   }]
+}
+```
+###Response
+```json
+{
+  "id":2,
+  "query":"commerce",
+  "data":[{
+     "id":2,
+     "query":"Top Songs",
+     "data":[{
+      {
+       "artist_name":"Sheppard",
+       "album_name":"Bomb's Away",
+       "track_name":"Geronimo"
+      },
+      {
+       "artist_name":"Bruno Mars",
+       "album_name":"Uptown Funk - Single",
+       "track_name":"Uptown Funk You Up"
+      }]
+   }]
 }
 ```
