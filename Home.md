@@ -94,7 +94,7 @@
   "data":[{
      "id":2,
      "query":"Top Songs",
-     "data":[{
+     "data":[
       {
        "artist_name":"Sheppard",
        "album_name":"Bomb's Away",
