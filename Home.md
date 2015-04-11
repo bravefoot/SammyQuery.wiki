@@ -50,7 +50,7 @@
 ```json
 {
   "id":2,
-  "query":"Top Songs",
+  "query":"top songs",
   "data":[]
 }
 ```
@@ -58,7 +58,7 @@
 ```json
 {
   "id":2,
-  "query":"Top Songs",
+  "query":"top songs",
   "data":[
       {
        "artist_name":"Sheppard",
@@ -81,7 +81,7 @@
   "query":"commerce",
   "data":[{
      "id":2,
-     "query":"Top Songs",
+     "query":"top songs",
      "data":[{}]
    }]
 }
@@ -93,7 +93,7 @@
   "query":"commerce",
   "data":[{
      "id":2,
-     "query":"Top Songs",
+     "query":"top songs",
      "data":[
       {
        "artist_name":"Sheppard",
