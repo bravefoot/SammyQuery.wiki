@@ -98,12 +98,14 @@
       {
        "artist_name":"Sheppard",
        "album_name":"Bomb's Away",
-       "track_name":"Geronimo"
+       "track_name":"Geronimo",
+       "track_price":"1.29"
       },
       {
        "artist_name":"Bruno Mars",
        "album_name":"Uptown Funk - Single",
-       "track_name":"Uptown Funk You Up"
+       "track_name":"Uptown Funk You Up",
+       "track_price":"1.29"
       }]
    }]
 }
