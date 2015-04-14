@@ -38,6 +38,7 @@
   "data":[{
     "query":"song",
     "data":[{
+         "category": "song",
          "track_name":"Viva la Vida",
          "artist_name":"Cold Play",
          "track_price":"1.29"
